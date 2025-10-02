@@ -1,0 +1,2 @@
+<livewire:styles />
+<livewire:scripts />
